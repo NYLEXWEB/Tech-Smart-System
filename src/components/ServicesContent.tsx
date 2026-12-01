@@ -158,6 +158,21 @@ export default function ServicesContent() {
       image: "/images/products/ip-video-door-phone-intercom-display.jpg",
       alt: "Video Door Phone and Intercom Systems Kerala",
     },
+    {
+      number: "11",
+      slug: "smart-hotel-locks",
+      title: "Smart & Hotel Door Lock Systems",
+      description:
+        "Complete hospitality and commercial smart door lock solutions including HL-series electronic hotel locks, RFID keycards, desktop encoders, handheld service units, and hotel management software.",
+      features: [
+        "Electronic hotel & smart door locks (HL100 to HL700, FE-1)",
+        "RFID keycards (CPU Card, S50, S70) & desktop RFID encoders",
+        "Handheld service unit for on-site lock programming & maintenance",
+        "Hotel management software for front-desk check-in & access logs",
+      ],
+      image: "/images/gallery/biometric-facial-recognition-smart-locks.png",
+      alt: "Smart and Hotel Door Lock Systems Kerala",
+    },
   ];
 
   return (

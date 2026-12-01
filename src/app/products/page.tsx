@@ -4,6 +4,7 @@ import Products from "@/components/Products";
 import BottomCta from "@/components/BottomCta";
 import SchemaOrg from "@/components/SchemaOrg";
 import { SITE_CONFIG } from "@/lib/seo-data";
+import { PRODUCTS } from "@/lib/products-data";
 import { getBreadcrumbSchema, getItemListSchema } from "@/lib/schema";
 
 export const metadata: Metadata = {
@@ -37,44 +38,15 @@ export default function ProductsPage() {
     { name: "Products", url: "/products" },
   ]);
 
-  const itemListSchema = getItemListSchema("Security & Automation Products", [
-    {
-      name: "CCTV Surveillance Cameras (HD, IP, 4K & AI)",
-      description: "Color night vision, 4K UHD, AI human/vehicle detection weatherproof cameras.",
-      image: "/images/products/cctv-surveillance-camera-kollam.jpg",
-      url: `${SITE_CONFIG.url}/services/cctv-installation`,
-    },
-    {
-      name: "eSSL Biometric Attendance & Face Recognition Systems",
-      description: "Touchless AI face recognition and optical fingerprint time attendance terminals.",
-      image: "/images/products/biometric-attendance-fingerprint-machine.jpg",
-      url: `${SITE_CONFIG.url}/services/biometric-attendance`,
-    },
-    {
-      name: "Smart Gate Automation Motors",
-      description: "Heavy-duty sliding and swing gate motors with remote keyfob and smartphone app controls.",
-      image: "/images/products/automatic-motorized-sliding-swing-gate.jpg",
-      url: `${SITE_CONFIG.url}/services/gate-automation`,
-    },
-    {
-      name: "Home & Office Smart Automation Modules",
-      description: "Modular glass touch switch panels, automated scene lighting, and appliance controls.",
-      image: "/images/products/smart-home-automation-controller-iot.jpg",
-      url: `${SITE_CONFIG.url}/services/home-automation`,
-    },
-    {
-      name: "Door Access Control Systems & Smart Locks",
-      description: "Electromagnetic EM locks, biometric fingerprint handles, and RFID access controllers.",
-      image: "/images/products/rfid-card-keypad-door-access-control.png",
-      url: `${SITE_CONFIG.url}/services/access-control`,
-    },
-    {
-      name: "Video Door Phones & Smart Intercoms",
-      description: "Color indoor touchscreen displays with night vision doorbells and door unlock triggers.",
-      image: "/images/products/ip-video-door-phone-intercom-display.jpg",
-      url: `${SITE_CONFIG.url}/services/video-door-phone`,
-    },
-  ]);
+  const itemListSchema = getItemListSchema(
+    "Security & Automation Products",
+    PRODUCTS.map((product) => ({
+      name: product.name,
+      description: product.description,
+      image: product.image,
+      url: `${SITE_CONFIG.url}${product.slug}`,
+    }))
+  );
 
   return (
     <>

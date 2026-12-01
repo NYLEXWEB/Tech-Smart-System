@@ -996,4 +996,87 @@ export const SERVICES_DATA: Record<string, ServiceSEOData> = {
       },
     ],
   },
+
+  "smart-hotel-locks": {
+    slug: "smart-hotel-locks",
+    number: "11",
+    title: "Smart & Hotel Door Lock Systems",
+    metaTitle: "Smart & Hotel Door Lock Systems in Kollam, Kerala | TechSmart Systems",
+    metaDescription:
+      "Electronic hotel door locks, RFID smart keycards, card encoders, handheld service units, and hotel lock management software in Kollam and across Kerala.",
+    keywords: [
+      "hotel door lock system Kerala",
+      "RFID hotel lock Kollam",
+      "smart door lock installation Kerala",
+      "hotel key card lock system",
+      "RFID encoder hotel lock",
+      "hotel management lock software Kerala",
+      "electronic hotel lock supplier Kollam",
+      "smart lock service Kerala",
+    ],
+    h1: "Smart & Hotel Door Lock Systems in Kollam, Kerala",
+    tagline: "Electronic Hotel Locks, RFID Keycards, Encoders & Hospitality Access Management",
+    description:
+      "Complete smart lock and hotel door lock solutions including electronic locks, RFID keycards, card encoders, handheld service units, and hotel management software across Kerala.",
+    longDescription:
+      "TechSmart Systems supplies, installs, and maintains comprehensive smart lock and hotel door lock systems for hotels, resorts, serviced apartments, offices, and modern residences across Kollam and all Kerala districts. Our hospitality and commercial lock lineup spans HL-series electronic hotel locks, FE-1 smart locks, CPU/S50/S70 RFID access cards, desktop RFID encoders, handheld service units, and dedicated hotel management software for seamless check-in keycard issuance and room security.",
+    heroImage: "/images/gallery/biometric-facial-recognition-smart-locks.png",
+    features: [
+      "Electronic hotel door locks (HL100, HL200, HL400, HL500, HL600, HL700, FE-1)",
+      "RFID smart keycards (CPU Card, S50, S70) with encrypted guest access",
+      "Desktop RFID encoders and handheld service units for effortless lock configuration",
+      "Dedicated hotel management software for check-in, room scheduling, and audit trails",
+      "Sleek smart lock accessories (HLSW-MF Grey & White) and mechanical override support",
+      "Professional on-site installation, staff training, and after-sales service across Kerala",
+    ],
+    specifications: [
+      { label: "Lock Models", value: "HL100, HL200, HL400, HL500, HL600, HL700, FE-1" },
+      { label: "Card Technologies", value: "CPU Card, Mifare S50, Mifare S70 RFID Keycards" },
+      { label: "Programming Tools", value: "Desktop RFID-Encoder & Handheld Service Unit" },
+      { label: "Software", value: "Hotel Management Software for Front-Desk Control" },
+      { label: "Applications", value: "Hotels, Resorts, Homestays, Offices & Apartments" },
+      { label: "Support", value: "On-site Installation, Setup & AMC Support in Kerala" },
+    ],
+    supportedBrands: ["TechSmart Lock Series", "eSSL", "Matrix", "Yale", "Dormakaba"],
+    applications: [
+      "Hotels, Resorts & Boutique Homestays",
+      "Serviced Apartments & Guest Houses",
+      "Corporate Offices & Executive Cabins",
+      "Hospitals, Hostels & Educational Campuses",
+    ],
+    faqs: [
+      {
+        question: "Do you supply complete hotel lock systems including cards, encoders, and software?",
+        answer:
+          "Yes! We provide the complete ecosystem including electronic hotel door locks (HL100 to HL700, FE-1), CPU/S50/S70 RFID keycards, desktop RFID encoders, handheld service units, and hotel management software with full installation and staff training.",
+      },
+      {
+        question: "Can we request a quote or demo for multiple hotel rooms in Kerala?",
+        answer:
+          "Yes, our engineering team in Kollam provides site assessments and tailored quotations for single rooms up to large multi-floor hotels and resorts across all Kerala districts.",
+      },
+      {
+        question: "Do you provide service and maintenance for installed smart & hotel locks?",
+        answer:
+          "Yes, TechSmart Systems offers installation, troubleshooting, handheld unit servicing, replacement keycards, and ongoing technical support across Kerala.",
+      },
+    ],
+    relatedServices: [
+      {
+        title: "Door Access Control",
+        slug: "access-control",
+        description: "Electromagnetic locks, RFID readers, and office entry controllers.",
+      },
+      {
+        title: "Biometric Attendance",
+        slug: "biometric-attendance",
+        description: "Touchless facial recognition and fingerprint attendance systems.",
+      },
+      {
+        title: "Video Door Phone",
+        slug: "video-door-phone",
+        description: "HD video intercoms with one-touch electronic lock release.",
+      },
+    ],
+  },
 };

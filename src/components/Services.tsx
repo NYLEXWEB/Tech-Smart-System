@@ -111,6 +111,19 @@ export default function Services() {
         </svg>
       ),
     },
+    {
+      number: "09",
+      slug: "smart-hotel-locks",
+      title: "Smart & Hotel Door Lock Systems",
+      description: "Complete electronic hotel door locks, RFID keycards, card encoders, handheld service units, and hotel management lock software across Kerala.",
+      image: "/images/services/Smart Hotel Lock Card Access.png",
+      alt: "Smart and Hotel Door Lock Systems Installation Kollam Kerala - TechSmart Systems",
+      icon: (
+        <svg className="w-5 h-5 text-slate-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.8} d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+        </svg>
+      ),
+    },
   ];
 
   return (

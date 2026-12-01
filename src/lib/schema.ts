@@ -190,6 +190,13 @@ export function getLocalBusinessSchema() {
             name: "Video Door Phone Systems",
           },
         },
+        {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            name: "Smart & Hotel Door Lock Systems",
+          },
+        },
       ],
     },
     knowsAbout: [
@@ -201,6 +208,7 @@ export function getLocalBusinessSchema() {
       "Smart Home Automation",
       "Motorized Gate Automation",
       "Door Access Control Systems",
+      "Smart & Hotel Door Lock Systems",
       "Video Door Phone Intercoms",
       "CCTV AMC & Repair Maintenance",
       "DVR and NVR Storage Redundancy",

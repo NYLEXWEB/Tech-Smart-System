@@ -15,6 +15,7 @@ export default function Footer() {
     { name: "Remote CCTV Monitoring", href: "/services/remote-monitoring" },
     { name: "Automatic Gate Automation", href: "/services/gate-automation" },
     { name: "Video Door Phones & Intercom", href: "/services/video-door-phone" },
+    { name: "Smart & Hotel Door Lock Systems", href: "/services/smart-hotel-locks" },
     { name: "CCTV Maintenance & AMC", href: "/services/cctv-maintenance-amc" },
   ];
 

@@ -1,5 +1,6 @@
 import { MetadataRoute } from "next";
 import { SITE_CONFIG, SERVICES_DATA } from "@/lib/seo-data";
+import { LOCK_PRODUCTS } from "@/lib/products-data";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.url;
@@ -73,5 +74,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
   );
 
-  return [...coreRoutes, ...serviceRoutes];
+  // Dedicated product detail pages
+  const productRoutes: MetadataRoute.Sitemap = LOCK_PRODUCTS.map((product) => ({
+    url: `${baseUrl}${product.slug}`,
+    lastModified: now,
+    changeFrequency: "weekly",
+    priority: 0.8,
+  }));
+
+  return [...coreRoutes, ...serviceRoutes, ...productRoutes];
 }
